@@ -23,7 +23,7 @@ def tune_xgboost(X_train, y_train):
         cv=5,
         scoring="accuracy",
         n_jobs=-1,
-        verbose=2  # 👈 this is enough for progress
+        verbose=2  # this is enough for progress
     )
 
     grid.fit(X_train, y_train)
